@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <style>
+      .title { font: bold 26px Arial, sans-serif; fill: #1a1a1a; }
+      .ent-title { font: bold 20px Arial, sans-serif; fill: #fff; }
+      .attr { font: 16px Arial, sans-serif; fill: #1a1a1a; }
+      .type { font: 14px Arial, sans-serif; fill: #666; }
+      .note { font: 14px Arial, sans-serif; fill: #555; }
+      .pk { font: bold 14px Arial, sans-serif; fill: #1e5aa8; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <text x="600" y="45" text-anchor="middle" class="title">ERD  PostgreSQL, AE5<0 �Elysium�</text>
+  <text x="600" y="75" text-anchor="middle" class="note">!5@25@=0O G0ABL: >4=0 B01;8F0 users</text>
+
+  <!-- USERS entity -->
+  <rect x="380" y="120" width="440" height="360" fill="#fff" stroke="#1e5aa8" stroke-width="3"/>
+  <rect x="380" y="120" width="440" height="48" fill="#1e5aa8"/>
+  <text x="600" y="152" text-anchor="middle" class="ent-title">USERS</text>
+
+  <text x="400" y="195" class="pk">PK</text><text x="440" y="195" class="attr">id</text><text x="620" y="195" class="type">INTEGER, AUTO_INCREMENT</text>
+  <line x1="395" y1="205" x2="805" y2="205" stroke="#ddd"/>
+  <text x="440" y="240" class="attr">email</text><text x="620" y="240" class="type">VARCHAR, UNIQUE</text>
+  <line x1="395" y1="250" x2="805" y2="250" stroke="#ddd"/>
+  <text x="440" y="285" class="attr">password_hash</text><text x="620" y="285" class="type">VARCHAR (BCrypt)</text>
+  <line x1="395" y1="295" x2="805" y2="295" stroke="#ddd"/>
+  <text x="440" y="330" class="attr">name</text><text x="620" y="330" class="type">VARCHAR</text>
+  <line x1="395" y1="340" x2="805" y2="340" stroke="#ddd"/>
+  <text x="440" y="375" class="attr">surname</text><text x="620" y="375" class="type">VARCHAR, NULL</text>
+  <line x1="395" y1="385" x2="805" y2="385" stroke="#ddd"/>
+  <text x="440" y="420" class="attr">phone</text><text x="620" y="420" class="type">VARCHAR, NULL</text>
+  <line x1="395" y1="430" x2="805" y2="430" stroke="#ddd"/>
+  <text x="440" y="465" class="attr">birth_date</text><text x="620" y="465" class="type">VARCHAR, NULL</text>
+
+  <!-- Client-only dashed box -->
+  <rect x="60" y="520" width="340" height="200" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="10,6"/>
+  <text x="230" y="550" text-anchor="middle" class="attr" fill="#666">">;L:> =0 :;85=B5 (=5 2 )</text>
+  <text x="80" y="585" class="note">" !5AA8O  SharedPreferences (user_id, email)</text>
+  <text x="80" y="615" class="note">" >@78=0  CartRepository (name, price, qty)</text>
+  <text x="80" y="645" class="note">" ">20@K  AB0B8G5A:89 :0B0;>3 2 Activity</text>
+  <text x="80" y="675" class="note">" 4@5A 4>AB02:8  M:@0= >?;0BK, =5 A>E@0=O5BAO</text>
+
+  <!-- Legend -->
+  <rect x="880" y="520" width="280" height="180" fill="#fafafa" stroke="#ccc"/>
+  <text x="1020" y="550" text-anchor="middle" class="attr">#A;>2=K5 >1>7=0G5=8O</text>
+  <rect x="900" y="570" width="50" height="35" fill="#fff" stroke="#1e5aa8" stroke-width="2"/>
+  <text x="965" y="593" class="note">"01;8F0 PostgreSQL</text>
+  <line x1="900" y1="630" x2="950" y2="630" stroke="#888" stroke-width="2" stroke-dasharray="8,4"/>
+  <text x="965" y="635" class="note">>:0;L=K5 40==K5</text>
+  <text x="900" y="670" class="note">!2O759 FK =5B  >4=0 ACI=>ABL</text>
+</svg>

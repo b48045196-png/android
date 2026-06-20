@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="950" viewBox="0 0 1400 950">
+  <defs>
+    <style>
+      .title { font: bold 26px Arial, sans-serif; fill: #1a1a1a; }
+      .proc-num { font: bold 16px Arial, sans-serif; fill: #1e5aa8; }
+      .proc-name { font: 13px Arial, sans-serif; fill: #1a1a1a; }
+      .entity { font: 16px Arial, sans-serif; fill: #1a1a1a; }
+      .store { font: 13px Arial, sans-serif; fill: #1a1a1a; }
+      .flow { font: 12px Arial, sans-serif; fill: #555; }
+      .note { font: 13px Arial, sans-serif; fill: #666; }
+    </style>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#666"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <text x="700" y="42" text-anchor="middle" class="title">DFD C@>25=L 1  ! �Elysium�</text>
+
+  <!-- External entity E1 -->
+  <rect x="40" y="380" width="150" height="80" fill="#fff" stroke="#333" stroke-width="2"/>
+  <text x="115" y="415" text-anchor="middle" class="entity">E1</text>
+  <text x="115" y="440" text-anchor="middle" class="entity">>:C?0B5;L</text>
+
+  <!-- Data stores -->
+  <g>
+    <line x1="240" y1="80" x2="420" y2="80" stroke="#333" stroke-width="2"/>
+    <line x1="240" y1="130" x2="420" y2="130" stroke="#333" stroke-width="2"/>
+    <line x1="240" y1="80" x2="240" y2="130" stroke="#333" stroke-width="3"/>
+    <text x="330" y="108" text-anchor="middle" class="store">D1 >;L7>20B5;8 (PostgreSQL)</text>
+
+    <line x1="200" y1="720" x2="400" y2="720" stroke="#333" stroke-width="2"/>
+    <line x1="200" y1="770" x2="400" y2="770" stroke="#333" stroke-width="2"/>
+    <line x1="200" y1="720" x2="200" y2="770" stroke="#333" stroke-width="3"/>
+    <text x="300" y="752" text-anchor="middle" class="store">D3 !5AA8O (SharedPreferences)</text>
+
+    <line x1="480" y1="720" x2="680" y2="720" stroke="#333" stroke-width="2"/>
+    <line x1="480" y1="770" x2="680" y2="770" stroke="#333" stroke-width="2"/>
+    <line x1="480" y1="720" x2="480" y2="770" stroke="#333" stroke-width="3"/>
+    <text x="580" y="752" text-anchor="middle" class="store">D2 >@78=0 (?0<OBL)</text>
+  </g>
+
+  <!-- Processes -->
+  <g>
+    <circle cx="340" cy="250" r="75" fill="#f0f7ff" stroke="#1e5aa8" stroke-width="3"/>
+    <text x="340" y="232" text-anchor="middle" class="proc-num">1.0</text>
+    <text x="340" y="252" text-anchor="middle" class="proc-name"> 538AB@0F8O 8</text>
+    <text x="340" y="268" text-anchor="middle" class="proc-name">0CB5=B8D8:0F8O</text>
+
+    <circle cx="560" cy="250" r="75" fill="#f0f7ff" stroke="#1e5aa8" stroke-width="3"/>
+    <text x="560" y="232" text-anchor="middle" class="proc-num">2.0</text>
+    <text x="560" y="255" text-anchor="middle" class="proc-name">#?@02;5=85</text>
+    <text x="560" y="271" text-anchor="middle" class="proc-name">?@>D8;5<</text>
+
+    <circle cx="800" cy="250" r="75" fill="#f0f7ff" stroke="#1e5aa8" stroke-width="3"/>
+    <text x="800" y="232" text-anchor="middle" class="proc-num">3.0</text>
+    <text x="800" y="255" text-anchor="middle" class="proc-name">@>A<>B@</text>
+    <text x="800" y="271" text-anchor="middle" class="proc-name">:0B0;>30</text>
+
+    <circle cx="560" cy="520" r="75" fill="#f0f7ff" stroke="#1e5aa8" stroke-width="3"/>
+    <text x="560" y="502" text-anchor="middle" class="proc-num">4.0</text>
+    <text x="560" y="525" text-anchor="middle" class="proc-name">#?@02;5=85</text>
+    <text x="560" y="541" text-anchor="middle" class="proc-name">:>@78=>9</text>
+
+    <circle cx="820" cy="520" r="75" fill="#f0f7ff" stroke="#1e5aa8" stroke-width="3"/>
+    <text x="820" y="502" text-anchor="middle" class="proc-num">5.0</text>
+    <text x="820" y="525" text-anchor="middle" class="proc-name">D>@<;5=85</text>
+    <text x="820" y="541" text-anchor="middle" class="proc-name">70:070</text>
+  </g>
+
+  <!-- Flows -->
+  <g stroke="#666" stroke-width="2" fill="none" marker-end="url(#arr)">
+    <path d="M 190 410 L 270 280"/><path d="M 190 420 L 490 280"/>
+    <path d="M 190 430 L 730 280"/><path d="M 190 450 L 490 520"/>
+    <path d="M 340 175 L 330 130"/><path d="M 330 130 L 340 175"/>
+    <path d="M 340 325 L 300 720"/><path d="M 560 325 L 300 720"/>
+    <path d="M 560 175 L 330 130"/><path d="M 875 310 L 635 480"/>
+    <path d="M 635 520 L 820 480"/><path d="M 820 595 L 580 720"/>
+    <path d="M 500 520 L 190 460"/>
+  </g>
+  <text x="200" y="340" class="flow">email, ?0@>;L</text>
+  <text x="200" y="360" class="flow">40==K5 ?@>D8;O</text>
+  <text x="350" y="200" class="flow">INSERT / login</text>
+  <text x="380" y="620" class="flow">user_id, profile_completed</text>
+  <text x="720" y="400" class="flow">?>78F8O B>20@0</text>
+  <text x="720" y="500" class="flow">AC<<0 70:070</text>
+  <text x="900" y="600" class="flow">>G8AB:0 D2</text>
+  <text x="250" y="480" class="flow">:>@78=0, 04@5A � E1</text>
+
+  <text x="60" y="900" class="note">0:07 8 04@5A 4>AB02:8 =5 ?8HCBAO 2 D1. >AAB0=>2;5=85 ?0@>;O  157 >1@0I5=8O : .</text>
+</svg>

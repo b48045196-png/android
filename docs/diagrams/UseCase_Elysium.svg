@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+  <defs>
+    <style>
+      .title { font: bold 26px Arial, sans-serif; fill: #1a1a1a; }
+      .label { font: 15px Arial, sans-serif; fill: #1a1a1a; }
+      .small { font: 13px Arial, sans-serif; fill: #555; }
+      .boundary { fill: #f0f7ff; stroke: #1e5aa8; stroke-width: 3; }
+      .case { fill: #fff; stroke: #333; stroke-width: 2; }
+      .api { fill: #e8f4ea; stroke: #666; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="700" y="45" text-anchor="middle" class="title">803@0<<0 20@80=B>2 8A?>;L7>20=8O  Elysium</text>
+
+  <!-- Actor -->
+  <circle cx="120" cy="330" r="22" fill="none" stroke="#333" stroke-width="2"/>
+  <line x1="120" y1="352" x2="120" y2="430" stroke="#333" stroke-width="2"/>
+  <line x1="70" y1="385" x2="170" y2="385" stroke="#333" stroke-width="2"/>
+  <line x1="120" y1="430" x2="80" y2="500" stroke="#333" stroke-width="2"/>
+  <line x1="120" y1="430" x2="160" y2="500" stroke="#333" stroke-width="2"/>
+  <text x="120" y="540" text-anchor="middle" class="label">>:C?0B5;L</text>
+
+  <!-- System boundary -->
+  <rect x="260" y="80" width="1080" height="820" rx="14" class="boundary"/>
+  <text x="800" y="115" text-anchor="middle" class="label" fill="#1e5aa8">>18;L=>5 ?@8;>65=85 Elysium</text>
+
+  <!-- Use cases -->
+  <g class="label">
+    <ellipse cx="400" cy="180" rx="95" ry="38" class="case"/><text x="400" y="175" text-anchor="middle">K1@0BL @538AB@0F8N</text><text x="400" y="193" text-anchor="middle">8;8 2E>4</text>
+    <ellipse cx="580" cy="180" rx="88" ry="32" class="case"/><text x="580" y="185" text-anchor="middle">0@538AB@8@>20BLAO</text>
+    <ellipse cx="760" cy="180" rx="78" ry="32" class="case"/><text x="760" y="185" text-anchor="middle">>9B8 2 A8AB5<C</text>
+    <ellipse cx="960" cy="180" rx="100" ry="38" class="case"/><text x="960" y="175" text-anchor="middle">>AAB0=>28BL ?0@>;L</text><text x="960" y="193" text-anchor="middle">(703;CH:0)</text>
+    <ellipse cx="480" cy="310" rx="105" ry="40" class="case"/><text x="480" y="305" text-anchor="middle">0?>;=8BL ?@>D8;L</text><text x="480" y="323" text-anchor="middle">(?5@2K9 2E>4)</text>
+    <ellipse cx="700" cy="310" rx="100" ry="32" class="case"/><text x="700" y="315" text-anchor="middle"> 540:B8@>20BL ?@>D8;L</text>
+    <ellipse cx="920" cy="310" rx="88" ry="32" class="case"/><text x="920" y="315" text-anchor="middle">@>A<>B@5BL :0B0;>3</text>
+    <ellipse cx="400" cy="450" rx="100" ry="38" class="case"/><text x="400" y="445" text-anchor="middle">@>A<>B@5BL B>20@K</text><text x="400" y="463" text-anchor="middle">:0B53>@88</text>
+    <ellipse cx="600" cy="450" rx="95" ry="38" class="case"/><text x="600" y="445" text-anchor="middle">>1028BL B>20@</text><text x="600" y="463" text-anchor="middle">2 :>@78=C</text>
+    <ellipse cx="800" cy="450" rx="88" ry="32" class="case"/><text x="800" y="455" text-anchor="middle">#?@02;OBL :>@78=>9</text>
+    <ellipse cx="1000" cy="450" rx="82" ry="32" class="case"/><text x="1000" y="455" text-anchor="middle">D>@<8BL 70:07</text>
+    <ellipse cx="500" cy="590" rx="95" ry="38" class="case"/><text x="500" y="585" text-anchor="middle">#:070BL 04@5A</text><text x="500" y="603" text-anchor="middle">4>AB02:8</text>
+    <ellipse cx="720" cy="590" rx="88" ry="32" class="case"/><text x="720" y="595" text-anchor="middle">>4B25@48BL >?;0BC</text>
+    <ellipse cx="940" cy="590" rx="105" ry="40" class="case"/><text x="940" y="585" text-anchor="middle">-:@0= CA?5H=>9</text><text x="940" y="603" text-anchor="middle">?>:C?:8</text>
+    <ellipse cx="700" cy="730" rx="130" ry="42" class="case"/><text x="700" y="720" text-anchor="middle">5@5:;NG8BL @0745;K</text><text x="700" y="738" text-anchor="middle">(;02=0O / 0B0;>3 / @>D8;L)</text>
+  </g>
+
+  <!-- Lines actor to cases (sample) -->
+  <g stroke="#999" stroke-width="1" fill="none">
+    <line x1="145" y1="400" x2="310" y2="180"/><line x1="145" y1="400" x2="490" y2="180"/>
+    <line x1="145" y1="400" x2="670" y2="180"/><line x1="145" y1="400" x2="850" y2="310"/>
+    <line x1="145" y1="400" x2="500" y2="450"/><line x1="145" y1="400" x2="700" y2="730"/>
+  </g>
+
+  <!-- API -->
+  <rect x="1180" y="760" width="140" height="90" rx="8" class="api"/>
+  <text x="1250" y="800" text-anchor="middle" class="label" fill="#1e5aa8">REST API</text>
+  <text x="1250" y="822" text-anchor="middle" class="small">Spring Boot</text>
+  <text x="1250" y="840" text-anchor="middle" class="small">PostgreSQL</text>
+  <path d="M 870 180 L 1180 790" stroke="#888" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 800 310 L 1180 810" stroke="#888" stroke-width="2" fill="none"/>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#888"/></marker></defs>
+  <text x="1000" y="165" class="small">POST /api/users, login, GET, PUT</text>
+
+  <text x="280" y="920" class="small">include: �E>4� � ?@>25@:0 ?@>D8;O =0 A5@25@5. >@78=0 8 70:07  B>;L:> =0 :;85=B5.</text>
+</svg>
